@@ -1,56 +1,56 @@
 testimonials:
   - avatar: /images/admin/avatar1.png
-    name: Andi
+    name: Budi
     message: >-
-      Saya memanfaatkan layanan pemasangan teralis dari teralis.bangunan.co
-      untuk hunian saya. Hasilnya memuaskan dan kualitasnya hebat.
+      Saya memakai layanan instalasi teralis dari teralis.bangunan.co untuk
+      hunian saya. Hasilnya memuaskan dan kualitasnya hebat.
     response: >-
-      Kami menghargai kepercayaan Anda! Senang bisa menyediakan teralis
+      Kami menghargai kepercayaan Anda! Senang bisa menyediakan teralis yang
       berkualitas untuk rumah Anda.
     rating: 4
   - avatar: /images/admin/avatar2.png
-    name: Ayu
+    name: Rina
     message: >-
-      teralis.bangunan.co benar-benar membantu saya dalam menggali dan melakukan
-      pemasangan pagar besi yang cocok dengan kebutuhan rumah saya. Pelayanannya
-      memuaskan sekali.
+      teralis.bangunan.co bantu sekali saya dalam menggali dan melakukan
+      pemasangan pagar besi yang tepat untuk rumah saya. Pelayanannya memuaskan
+      sekali.
     response: >-
-      Kami amat menghargai ulasan Anda. Senang mendengar bahwa Anda puas dengan
-      pagar besi dari kami
+      Kami menghargai feedback. Senang mengetahui Anda terkesan dengan pagar
+      besi yang kami sediakan.
     rating: 4
   - avatar: /images/admin/avatar3.png
-    name: Budi
-    message: >-
-      Pagar besi dari teralis.bangunan.co tepat untuk proyek ruko saya.
-      Pemasangannya lancar dan hasilnya sangat memuaskan.
-    response: >-
-      Terima kasih! Kami dedikasi untuk menyediakan layanan dan produk
-      berkualitas untuk proyek Anda
-    rating: 4
-  - avatar: /images/admin/avatar4.png
     name: Samsul
     message: >-
-      Saya sangat senang dengan hasil pemasangan teralis dari
-      teralis.bangunan.co. Rumah saya kini tampak lebih aman dan tampak modern.
+      Pagar besi yang saya beli dari teralis.bangunan.co tepat untuk proyek ruko
+      saya. Pemasangannya efisien dan hasilnya sangat memuaskan.
     response: >-
-      Kami gembira mendengar bahwa Anda senang dengan layanan kami. Terima kasih
-      atas kepercayaan!
+      Terima kasih! Kami berkomitmen untuk memberikan layanan dan produk
+      berkualitas untuk proyek Anda.
+    rating: 4
+  - avatar: /images/admin/avatar4.png
+    name: Hendra
+    message: >-
+      Saya sangat puas dengan hasil instalasi teralis dari teralis.bangunan.co.
+      Rumah saya kini lebih aman dan terlihat modern.
+    response: >-
+      Kami gembira mendengar bahwa Anda puas dengan layanan kami. Terima kasih
+      atas kepercayaan Anda!
     rating: 5
   - avatar: /images/admin/avatar5.png
-    name: Lina
+    name: Maya
     message: >-
-      Layanan teralis.bangunan.co benar-benar baik. Pagar besi yang saya pesan
-      luar biasa dan sesuai dengan desain yang saya impikan.
+      Pelayanan dari teralis.bangunan.co sangat memuaskan. Pagar besi yang saya
+      pesan berkualitas tinggi dan cocok dengan desain yang saya harapkan.
     response: >-
-      Terima kasih! Kami gembira bisa membantu mewujudkan desain yang Anda
-      inginkan dengan pagar besi yang berkualitas.
+      Terima kasih! Kami senang bisa membantu mewujudkan desain yang Anda
+      harapkan dengan pagar besi berkualitas.
     rating: 4
   - avatar: /images/admin/avatar6.png
-    name: Fajar
+    name: Eko
     message: >-
-      Teralis besi dari teralis.bangunan.co cocok untuk menjaga jendela hunian
-      saya. Proses pemasangan cepat dan sangat profesional.
+      Teralis besi dari teralis.bangunan.co tepat untuk menjaga jendela rumah
+      saya. Proses pemasangan cepat dan profesional.
     response: >-
-      Kami bahagia mendengar bahwa Anda terkesan dengan produk kami. Terima
+      Kami gembira mendengar bahwa Anda terkesan dengan produk kami. Terima
       kasih atas ulasannya!
     rating: 4
